@@ -1,0 +1,17 @@
+{
+  "name": "whatsapp-telegram-bridge",
+  "version": "1.0.0",
+  "description": "Ponte entre WhatsApp Business API e Telegram",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Manus AI",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5"
+  }
+}
